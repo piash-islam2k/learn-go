@@ -1,4 +1,4 @@
-# 🚀 Learn Go
+# 🚀 Learning Go step by step.
 
 A simple repository for learning and practicing the Go programming language.
 
